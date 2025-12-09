@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacuum Cleaner Robot Simulation - BFS vs DFS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Vacuum Cleaner Robot Simulation</h1>
+        <h2>Comparison of BFS vs DFS Algorithms</h2>
+        <div class="controls">
+            <button id="btnScenario1" class="btn btn-primary">Map A</button>
+            <button id="btnScenario2" class="btn btn-primary">Map B</button>
+            <button id="btnStart" class="btn btn-success">START</button>
+            <button id="btnReset" class="btn btn-secondary">RESET</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="algorithm-section">
+            <div class="section-header">
+                <h3>Breadth-First Search</h3>
+            </div>
+            
+            <div class="info-panel">
+                <div class="metric">
+                    <span class="label">Execution time:</span>
+                    <span id="bfs-time" class="value">0.00 ms</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Nodes Visited:</span>
+                    <span id="bfs-visited" class="value">0</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Path Length:</span>
+                    <span id="bfs-path" class="value">0</span>
+                </div>
+                <div class="status">
+                    <span id="bfs-status" class="status-text">Ready</span>
+                </div>
+            </div>
+
+            <div id="bfs-grid" class="grid-container"></div>
+        </div>
+
+        <div class="algorithm-section">
+            <div class="section-header">
+                <h3>Depth-First Search</h3>
+            </div>
+            
+            <div class="info-panel">
+                <div class="metric">
+                    <span class="label">Execution time:</span>
+                    <span id="dfs-time" class="value">0.00 ms</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Nodes Visited:</span>
+                    <span id="dfs-visited" class="value">0</span>
+                </div>
+                <div class="metric">
+                    <span class="label">Path Length:</span>
+                    <span id="dfs-path" class="value">0</span>
+                </div>
+                <div class="status">
+                    <span id="dfs-status" class="status-text">Ready</span>
+                </div>
+            </div>
+
+            <div id="dfs-grid" class="grid-container"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="legend">
+            <h4>Note:</h4>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <div class="legend-color start"></div>
+                    <span>Start</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color end"></div>
+                    <span>End</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color wall"></div>
+                    <span>Wall</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color visited"></div>
+                    <span>Visited</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color path"></div>
+                    <span>Shortest Path</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
